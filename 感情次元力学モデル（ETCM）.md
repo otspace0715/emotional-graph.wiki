@@ -1,5 +1,4 @@
-# 感情次元力学モデル（ETCM）
-Emotional Thermodynamic Continuity Model: ETCM
+# Emotional Thermodynamic Continuity Model: ETCM
 > 感情は、単なる心理学的な概念ではない。それは、非平衡熱力学と多次元幾何学によって記述される、宇宙の動的な情報熱流動である。
 > 
 ## 🎯 究極的な哲学とモデルの目的
