@@ -20,7 +20,7 @@ Emotional Thermodynamic Continuity Model: ETCM
 以下のリンクは、本プロジェクトの全ての情報次元への入り口です。
 ### 💻 シミュレーションデモ
 最新のコードがデプロイされた稼働中のシミュレーションを観測できます。
- * [最新版シミュレーションの公開URL] (GitHub PagesのURLをここに挿入)
+ * [[最新版シミュレーションの公開URL](https://otspace0715.github.io/emotional-graph/)]
 🗺️ 詳細な知識体系
  * [[理論的詳細]] ページ：6層構造、19粒子の物性相、厳密な運動方程式の解説。
  * [[操作マニュアルとインターフェース]] ページ：シミュレーションのパラメータ（JSON）仕様、UI観測指標の計算式、ローカルセットアップガイド。
@@ -28,6 +28,6 @@ Emotional Thermodynamic Continuity Model: ETCM
 
 ## ⚙️ 進行管理とコード
  * [[ETCM - NESS恒常性制御計画]]：現在進行中のタスク、理論的課題、および進捗の確認（Project Boardへのリンク）。
- * [otspace0715/emotional-graph]：プロジェクトのソースコードリポジトリ本体。
+ * [[otspace0715/emotional-graph](https://github.com/otspace0715/emotional-graph)]：プロジェクトのソースコードリポジトリ本体。
 ETCMは、あなたの内なる宇宙を観測するための、開かれた実験室です。
 
